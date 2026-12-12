@@ -14,4 +14,4 @@ Open `index.html` in a modern browser. No build tools or server are required. Da
 - Group items by store section and adjust a section when needed.
 - Track shopping progress and copy the list.
 
-Aisle numbers are not included because the source photos show groupings, not consistent numbered aisles.
+Each item can have an optional aisle number. Items remain grouped by store section and sort by aisle number within each section.
